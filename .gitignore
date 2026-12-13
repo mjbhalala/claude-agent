@@ -1,0 +1,122 @@
+
+# =====================================
+# Node.js dependencies
+# =====================================
+node_modules/
+jspm_packages/
+bower_components/
+
+# =====================================
+# Build output
+# =====================================
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+coverage/
+.turbo/
+.cache/
+
+# =====================================
+# Environment variables and secrets
+# =====================================
+.env
+.env.*
+!.env.example
+!.env.template
+
+# API keys and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account.json
+secrets/
+certificates/
+
+# =====================================
+# TypeScript
+# =====================================
+*.tsbuildinfo
+
+# =====================================
+# Logs
+# =====================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =====================================
+# Package manager
+# =====================================
+.npm/
+.pnpm-store/
+.yarn/*
+!.yarn/patches/
+!.yarn/plugins/
+!.yarn/releases/
+!.yarn/versions/
+
+# =====================================
+# Testing
+# =====================================
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# =====================================
+# IDE and editors
+# =====================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# =====================================
+# Operating system
+# =====================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =====================================
+# Runtime and temporary files
+# =====================================
+tmp/
+temp/
+*.tmp
+*.swp
+*.bak
+*.pid
+
+# =====================================
+# Frameworks
+# =====================================
+.vercel/
+.netlify/
+.svelte-kit/
+.angular/
+.parcel-cache/
+
+# =====================================
+# Claude AI / Agent development
+# =====================================
+.claude/settings.local.json
+.claude/cache/
+.claude/*.local.json
+
+# =====================================
+# Local databases and generated data
+# =====================================
+*.sqlite
+*.sqlite3
+*.db
+data/local/
